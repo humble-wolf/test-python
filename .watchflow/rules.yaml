@@ -1,0 +1,8 @@
+rules:
+  - description: "Pull requests require at least 2 approvals unless the author is a maintainer"
+    enabled: true
+    severity: high
+    event_types: [pull_request]
+    parameters:
+      min_approvals: 2
+      author_team_is: maintainer
